@@ -1,0 +1,31 @@
+{
+  "name": "pascal",
+  "displayName": "Pascal",
+  "version": "1.0.0",
+  "description": "Ask Claude about your company's finances in Pascal: cash position and forecast, overdue invoices, suspicious supplier invoices, monthly results, contract terms and company registry data. Read-only.",
+  "author": {
+    "name": "Ondra sp. z o.o.",
+    "email": "hello@pascal.expert",
+    "url": "https://pascal.expert"
+  },
+  "homepage": "https://pascal.expert/claude",
+  "repository": "https://github.com/grzegorzpalmer/pascal-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "accounting",
+    "cash flow",
+    "invoices",
+    "receivables",
+    "payables",
+    "controlling",
+    "contracts",
+    "DATEV",
+    "KSeF"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://pascal.expert/claude",
+  "supportUrl": "https://pascal.expert/contact",
+  "privacyPolicyUrl": "https://pascal.expert/app-privacy",
+  "termsOfServiceUrl": "https://pascal.expert/terms"
+}

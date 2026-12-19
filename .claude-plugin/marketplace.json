@@ -1,0 +1,18 @@
+{
+  "name": "pascal-expert",
+  "owner": {
+    "name": "Ondra sp. z o.o.",
+    "email": "hello@pascal.expert",
+    "url": "https://pascal.expert"
+  },
+  "metadata": {
+    "description": "Pascal for Claude: your company's finances, documents and contracts, read-only."
+  },
+  "plugins": [
+    {
+      "name": "pascal",
+      "source": "./pascal",
+      "description": "Ask Claude about your company's finances in Pascal: cash position and forecast, overdue invoices, suspicious supplier invoices, monthly results, contract terms and company registry data. Read-only."
+    }
+  ]
+}

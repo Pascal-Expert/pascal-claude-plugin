@@ -9,7 +9,7 @@
     "url": "https://pascal.expert"
   },
   "homepage": "https://pascal.expert/claude",
-  "repository": "https://github.com/grzegorzpalmer/pascal-claude-plugin",
+  "repository": "https://github.com/Pascal-Expert/pascal-claude-plugin",
   "license": "MIT",
   "keywords": [
     "finance",

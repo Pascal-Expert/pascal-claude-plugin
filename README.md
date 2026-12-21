@@ -8,7 +8,7 @@ The plugin is in the [`pascal`](pascal) folder; its [README](pascal/README.md) e
 and how it handles data. Install it in Claude Code with:
 
 ```
-/plugin install pascal --marketplace grzegorzpalmer/pascal-claude-plugin
+/plugin install pascal --marketplace Pascal-Expert/pascal-claude-plugin
 ```
 
 More about Pascal: <https://pascal.expert/claude>. Support: <hello@pascal.expert>.

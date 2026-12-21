@@ -28,7 +28,7 @@ original files.
 In Claude, install Pascal from the plugin directory. In Claude Code you can also run:
 
 ```
-/plugin install pascal --marketplace grzegorzpalmer/pascal-claude-plugin
+/plugin install pascal --marketplace Pascal-Expert/pascal-claude-plugin
 ```
 
 ## How it works

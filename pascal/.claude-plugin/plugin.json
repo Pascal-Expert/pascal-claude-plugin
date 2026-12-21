@@ -23,7 +23,7 @@
     "DATEV",
     "KSeF"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://pascal.expert/claude",
   "supportUrl": "https://pascal.expert/contact",
   "privacyPolicyUrl": "https://pascal.expert/app-privacy",
